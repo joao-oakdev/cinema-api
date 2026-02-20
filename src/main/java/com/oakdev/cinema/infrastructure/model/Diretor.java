@@ -4,25 +4,17 @@ import jakarta.persistence.*;
 import lombok.*;
 
 @Entity
-@Table(name = "tb_filmes")
+@Table(name = "tb_diretor")
 @Setter
 @Getter
 @AllArgsConstructor
 @NoArgsConstructor
 @Builder
-public class FilmesModel {
+public class Diretor {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
     @Column
     private String nome;
-    @Column
-    private String classificacao;
-    @Column
-    private String genero;
-
-    @ManyToOne
-    @JoinColumn(name = "diretor_id")
-    private DiretorModel diretor;
 }
