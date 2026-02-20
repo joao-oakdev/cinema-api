@@ -1,9 +1,9 @@
 package com.oakdev.cinema.infrastructure.repository;
 
-import com.oakdev.cinema.infrastructure.model.FilmesModel;
+import com.oakdev.cinema.infrastructure.model.Filmes;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 
 @Repository
-public interface FilmesRepository extends JpaRepository<FilmesModel, Long> {
+public interface FilmesRepository extends JpaRepository<Filmes, Long> {
 }
